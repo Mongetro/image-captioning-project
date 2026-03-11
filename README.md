@@ -9,6 +9,7 @@
 A professional image captioning project that uses Salesforce's **BLIP** (Bootstrapping Language-Image Pre-training) model to automatically generate descriptive captions for images. The project includes three different interfaces: command-line tool, web application, and web scraper.
 
 ## 📋 Table of Contents
+
 - [Features](#-features)
 - [Project Structure](#-project-structure)
 - [Installation](#-installation)
@@ -36,14 +37,12 @@ A professional image captioning project that uses Salesforce's **BLIP** (Bootstr
 - **🔧 Easy Customization**: Modular code structure for easy modifications
 - **📱 Responsive Design**: Web interface works on desktop and mobile devices
 
-
 ## 📁 Project Structure
 
 ```sh
 image-captioning-project/
 │
 ├── src/
-│ ├── init.py
 │ ├── simple_caption.py # Command-line image captioning
 │ ├── web_app.py # Gradio web interface
 │ └── url_captioner.py # Web scraper with image captioning
@@ -60,10 +59,10 @@ image-captioning-project/
 └── LICENSE # MIT License
 ```
 
-
 ## 🛠️ Installation
 
 ### Prerequisites
+
 - Python 3.10 or higher (Python 3.12 recommended)
 - pip package manager
 - Git (optional, for cloning)
@@ -104,19 +103,19 @@ wget https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia
 
 Generate a caption for a single image:
 
-``` sh
+```sh
 python3 src/simple_caption.py --image images/lion.jpg
 ```
 
 With a custom prompt:
 
-``` sh
+```sh
 python3 src/simple_caption.py --image images/lion.jpg --prompt "a wildlife photo of"
 ```
 
 Expected output:
 
-``` sh
+```sh
 ============================================================
 📝 GENERATED CAPTION
 ============================================================
@@ -131,13 +130,13 @@ the image of a lion
 
 Launch the interactive Gradio web interface:
 
-``` sh
+```sh
 python3 src/web_app.py
 ```
 
 After running, you'll see:
 
-``` sh
+```sh
 ============================================================
 🚀 STARTING WEB APPLICATION
 ============================================================
@@ -165,6 +164,7 @@ python3 src/url_captioner.py "https://en.wikipedia.org/wiki/IBM"
 # With custom parameters
 python3 src/url_captioner.py "https://en.wikipedia.org/wiki/Paris" --max-images 20 --output my_captions.txt
 ```
+
 Arguments:
 
 - url: Website URL to scrape (required)
@@ -211,6 +211,7 @@ Food	"the image of a plate of food"
 This project uses the **BLIP-base** model from Salesforce, a state-of-the-art vision-language model.
 
 **Model Specifications:**
+
 - **Architecture**: BLIP (Bootstrapping Language-Image Pre-training) with ViT-B/16 and BERT-base
 - **Parameters**: ~223 million (approx. 230M)
 - **Training Data**: COCO, Visual Genome, Conceptual Captions (3.3M+ image-text pairs)
@@ -218,7 +219,6 @@ This project uses the **BLIP-base** model from Salesforce, a state-of-the-art vi
 - **Language**: English (primary), with some multilingual capabilities
 - **Paper**: [BLIP: Bootstrapping Language-Image Pre-training](https://arxiv.org/abs/2201.12086) (Salesforce, 2022)
 - **HuggingFace**: [Salesforce/blip-image-captioning-base](https://huggingface.co/Salesforce/blip-image-captioning-base)
-
 
 Why BLIP?
 
@@ -229,7 +229,6 @@ Why BLIP?
 - Well-documented and widely adopted
 
 - Available on HuggingFace Hub
-
 
 **🔧 Troubleshooting**
 
@@ -245,6 +244,7 @@ pip3 install -r requirements.txt
 ```
 
 2. Model loading warnings
+
 - The warnings about tied weights and unexpected keys are normal and can be safely ignored
 - They don't affect the model's performance
 

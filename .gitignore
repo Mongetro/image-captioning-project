@@ -105,19 +105,13 @@ Thumbs.db
 *~
 
 # ============================================
-# PROJECT SPECIFIC - CAREFULLY MANAGED
+# PROJECT SPECIFIC
 # ============================================
 
-# Images - We keep example images, ignore personal ones
-# But we'll keep a .gitkeep to maintain the folder structure
+# Images - Keep the example image, ignore personal ones
 images/
-!images/.gitkeep
+!images/
 !images/lion.jpg
-!images/lion.png
-!images/README.md
 
-# Outputs - We keep example outputs, ignore generated ones
+# Outputs - Ignore all generated outputs (they are created automatically)
 outputs/
-!outputs/.gitkeep
-!outputs/example_captions.txt
-!outputs/README.md
